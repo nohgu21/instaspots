@@ -1,0 +1,34 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  
+}
+
+
+body {
+  font-family: sans-serif;
+  background-color: #fdf6e9;
+  color: #333;
+  
+}
+
+.header {
+  background-color: #fff;
+  text-align: center;
+}
+
+.avatar img {
+  border-radius: 5%;
+}
+
+.fa-solid.fa-heart {
+  color: red; 
+}
+
+.fa-regular.fa-heart {
+  color: black; 
+}
+
+
+
+
