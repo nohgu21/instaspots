@@ -64,7 +64,7 @@ function DisplayCards() {
               <h2 className="font-semibold text-lg w-full">{profile.name}</h2>
               <p className="title">{profile.title}</p>
 
-              <div className="mt-30">
+              <div className="mt-25">
                 <a
                   href="javascript:void(0);"
                   className="edit-profile flex gap-1"
@@ -79,7 +79,7 @@ function DisplayCards() {
               </div>
             </div>
 
-            <div className="btn-section ml-[69%] ">
+            <div className="btn-section ml-[65%] ">
               <button
                 className="new-post bg-[#1c1c1c] p-3 rounded-sm text-[#fdf6e9]"
                 onClick={() => setShowPostModal(true)}
